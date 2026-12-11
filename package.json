@@ -1,0 +1,18 @@
+{
+  "name": "duel-box",
+  "version": "1.0.0",
+  "description": "Mobile-first 2-player mini-game arcade featuring Pour Duel (Pass & Play + Online Room Codes).",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/pour-duel.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
